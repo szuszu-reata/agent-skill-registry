@@ -1,0 +1,23 @@
+schemaVersion: 1
+name: presentation-art-director-community
+version: 1.2.0-rc5
+description: 製作、改版與驗收可編輯的中英文 PowerPoint 簡報，涵蓋美術指導、講者備註與視覺檢查。
+tags:
+  - presentations
+  - powerpoint
+  - art-direction
+  - visual-qa
+entrypoint: SKILL.md
+compatibility:
+  - codex
+permissions:
+  filesystem:
+    read: true
+    write: true
+  shell: true
+  network: []
+requires:
+  tools:
+    - python
+  pythonDependencies: requirements.txt
+verified: false
